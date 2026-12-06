@@ -31,7 +31,7 @@ jobs:
           path: |
             app/build/outputs/apk/debug/*.apk
             app/build/outputs/apk/release/*.apk
-          retention-days: 3
+          retention-days: 1
       - name: Publier la version "latest"
         if: github.ref == 'refs/heads/main'
         uses: softprops/action-gh-release@v2
